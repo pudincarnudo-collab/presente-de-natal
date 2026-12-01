@@ -1,0 +1,83 @@
+@import url('https://fonts.googleapis.com/css2?family=DM+Serif+Display&family=Quicksand:wght@400;600&display=swap');
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  background: #121212;
+  color: #7128FC;
+  font-family: 'Quicksand', sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.container {
+  padding: 35px 20px;
+  max-width: 500px;
+  animation: appear 1.5s ease;
+}
+
+h1 {
+  font-family: 'DM Serif Display', serif;
+  font-size: 55px;
+  color: #7128FC;
+  line-height: 1.1;
+}
+
+.subtitle {
+  letter-spacing: 4px;
+  font-size: 10px;
+  color: #7128FC;
+}
+
+.message {
+  line-height: 1.8;
+  color: #7128FC;
+}
+
+.stars, .decoration {
+  color: #d9a6ad;
+  font-size: 25px;
+  margin: 25px;
+}
+
+button {
+  background:#7128FC ;
+  color: white;
+  border: none;
+  padding: 15px 25px;
+  border-radius: 30px;
+  font-family: inherit;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+button:hover {
+  transform: scale(1.08);
+  background: #c17b91;
+}
+
+#secret {
+  color: #e6b9c5;
+  margin-top: 25px;
+}
+
+@keyframes appear {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+#secretImage {
+  display: none;
+  width: 250px;
+  max-width: 100%;
+  margin: 25px auto;
+  border-radius: 15px;
+}
+
